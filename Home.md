@@ -6,7 +6,7 @@ The game is early but playable. It is free, without ads, trackers, accounts or a
 
 ![Visiting a neighbour: her house, barn, hen house and hives](https://raw.githubusercontent.com/dawidolko/Kamionka-Game-Flutter/main/docs/readme/visit.webp)
 
-## What is in it
+## Features
 
 - A quarry with five beds, slides and powder kegs
 - Eight crops, eleven workshops and animal houses, thirteen decorations, land to buy
