@@ -1,5 +1,7 @@
 # Kamionka
 
+![Kamionka: a picture of the project above a band with its logo, its name and kamionka.dawidolko.pl](https://raw.githubusercontent.com/wiki/dawidolko/Kamionka-Game-Flutter/images/banner.jpg)
+
 A game about a village by a quarry, made with Flutter and Flame. You dig stone, build a farm and help your neighbours. It runs in the browser: **[kamionka.dawidolko.pl](https://kamionka.dawidolko.pl/)**.
 
 The game is early but playable. It is free, without ads, trackers, accounts or anything to buy, and after the first visit it works without a network.
@@ -17,6 +19,8 @@ The game is early but playable. It is free, without ads, trackers, accounts or a
 - Polish and English, keyboard control, less motion, text size, left-handed layout, and a list that does everything the map does
 
 The neighbours, the league and the guilds are run by the computer, and the game says so.
+
+![A grown farm: workshops, eight crops with signs over the ripe fields, and the quarry behind it](https://raw.githubusercontent.com/dawidolko/Kamionka-Game-Flutter/main/docs/readme/farm.webp)
 
 ## Pages
 

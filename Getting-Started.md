@@ -31,3 +31,5 @@ npm install
 npm run art
 npm run sound
 ```
+
+![The same farm in the dark with lit windows and fires](https://raw.githubusercontent.com/dawidolko/Kamionka-Game-Flutter/main/docs/readme/night.webp)

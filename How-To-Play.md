@@ -6,6 +6,8 @@
 4. **Visit.** On every neighbour's farm you can help on three spots a day, and it costs no energy. Friends come back and leave a bonus; bonuses mean more energy, quicker rest and faster growth.
 5. **Compete or cooperate.** The league starts again every week. A guild has one goal a week that its members reach together.
 
+![A face of rocks with a powder keg and the haul of the trip](https://raw.githubusercontent.com/dawidolko/Kamionka-Game-Flutter/main/docs/readme/quarry.webp)
+
 ## Play with friends
 
 Your farm fits into a link. Send it in any chat; your friend opens it, visits your farm and can send a bonus back the same way.
